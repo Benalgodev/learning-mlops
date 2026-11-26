@@ -6,12 +6,25 @@ Travaux pratiques du module MLOps — [cours elomedah/ia, 04-mlops/01-intro](htt
 
 ```text
 learning-mlops/
+├── .devcontainer/devcontainer.json # Codespace : Docker-in-Docker + lancement auto du setup
 ├── .gitignore                      # Python + data/ + models/ (non versionnés)
+├── scripts/codespace_setup.sh      # labs 02/03 + exécution des notebooks
 ├── environment.yml                 # environnement Conda « mlops »
 ├── notebooks/
 │   └── 04-read-parquet.ipynb       # TP 04 : lecture Parquet + exercice multi-mois
 └── 05-duration-prediction.ipynb    # TP 05 : prédiction de la durée d'un trajet
 ```
+
+## Démarrer dans GitHub Codespaces (labs 02 et 03)
+
+**Code → Codespaces → Create codespace on main.** À la création, le Codespace lance automatiquement `scripts/codespace_setup.sh`, qui :
+
+1. installe Anaconda, en vérifiant son empreinte SHA-256 ;
+2. crée l'environnement Conda `mlops` à partir de `environment.yml` ;
+3. vérifie Docker : `docker version`, `docker compose version` et `docker run --rm hello-world` (Docker-in-Docker via `.devcontainer/`) ;
+4. exécute les notebooks 04 et 05, puis pousse les résultats.
+
+Pour le relancer à la main : `bash scripts/codespace_setup.sh`.
 
 ## Reproduire
 
