@@ -10,6 +10,7 @@ learning-mlops/
 ├── .gitignore                      # Python + data/ + models/ (non versionnés)
 ├── scripts/codespace_setup.sh      # labs 02/03 + exécution des notebooks
 ├── environment.yml                 # environnement Conda « mlops »
+├── 01-intro/reponses-cours.md      # réponses aux activités A–D et restitution de cours.md
 ├── notebooks/
 │   └── 04-read-parquet.ipynb       # TP 04 : lecture Parquet + exercice multi-mois
 └── 05-duration-prediction.ipynb    # TP 05 : prédiction de la durée d'un trajet
